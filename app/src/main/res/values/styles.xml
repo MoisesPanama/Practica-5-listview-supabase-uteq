@@ -1,0 +1,53 @@
+<resources>
+    <!-- Estilos de texto compartidos por las filas de los tres listados. -->
+    <style name="CategoriaNoticia">
+        <item name="android:textColor">@color/verde_uteq</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TituloNoticiaFila">
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="TituloVideoFila">
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="TituloRevistaFila">
+        <item name="android:textColor">@color/verde_uteq</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="FechaFila">
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FechaRevistaFila">
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="EnlaceFila">
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:textColor">@color/morado_enlace</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

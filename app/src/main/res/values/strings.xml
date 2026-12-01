@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">InfoUTEQ</string>
+
+    <!-- Menú principal -->
+    <string name="portal_informativo">Portal informativo</string>
+    <string name="portal_subtitulo">Noticias, videos y revistas de la UTEQ</string>
+    <string name="menu_noticias_titulo">Noticias</string>
+    <string name="menu_noticias_subtitulo">Últimas 10 noticias institucionales</string>
+    <string name="menu_videos_titulo">Resúmenes semanales</string>
+    <string name="menu_videos_subtitulo">Últimos 10 videos en YouTube</string>
+    <string name="menu_revistas_titulo">Revista mensual</string>
+    <string name="menu_revistas_subtitulo">Últimas 10 ediciones en PDF</string>
+    <string name="pie_uteq">UTEQ 2026</string>
+
+    <!-- Encabezados de los listados -->
+    <string name="marca_uteq">UTEQ</string>
+    <string name="marca_noticias">Noticias</string>
+    <string name="marca_revista">Revista</string>
+
+    <!-- Fechas y textos de respaldo -->
+    <string name="fecha_publicacion">Publicada el: %1$s</string>
+    <string name="revista_anio_mes">Año: %1$s Mes %2$s</string>
+    <string name="fecha_no_disponible">Sin fecha</string>
+    <string name="anio_no_disponible">----</string>
+    <string name="mes_no_disponible">--</string>
+    <string name="sin_categoria">Sin categoría</string>
+    <string name="sin_titulo">Sin título</string>
+    <string name="enlace_no_disponible">Enlace no disponible</string>
+
+    <!-- Estados de las listas -->
+    <string name="vacio_noticias">Todavía no hay noticias publicadas.\nDesliza hacia abajo para actualizar.</string>
+    <string name="vacio_videos">Todavía no hay videos publicados.\nDesliza hacia abajo para actualizar.</string>
+    <string name="vacio_revistas">Todavía no hay revistas publicadas.\nDesliza hacia abajo para actualizar.</string>
+    <string name="error_cargar_noticias">No se pudieron cargar las noticias.\nDesliza hacia abajo para reintentar.</string>
+    <string name="error_cargar_videos">No se pudieron cargar los videos.\nDesliza hacia abajo para reintentar.</string>
+    <string name="error_cargar_revistas">No se pudieron cargar las revistas.\nDesliza hacia abajo para reintentar.</string>
+
+    <!-- Enlaces -->
+    <string name="enlace_sin_url">Este elemento no tiene enlace</string>
+    <string name="enlace_sin_app">No hay una app para abrir el enlace</string>
+
+    <!-- Errores de Supabase -->
+    <string name="error_conexion">Error de conexión</string>
+    <string name="error_conexion_mensaje">No se pudieron obtener los datos desde Supabase. Revisa tu conexión a internet e inténtalo de nuevo.</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="cerrar">Cerrar</string>
+
+    <!-- Accesibilidad -->
+    <string name="desc_escudo_uteq">Escudo de la UTEQ</string>
+    <string name="desc_logo_uteq">Logotipo de la UTEQ</string>
+    <string name="desc_icono_youtube">Contenido de YouTube</string>
+    <string name="desc_icono_pdf">Documento PDF</string>
+    <string name="desc_imagen_generica">Imagen del contenido</string>
+    <string name="desc_reproducir_generico">Reproducir el video</string>
+    <string name="desc_abrir_noticias">Abrir la sección de noticias</string>
+    <string name="desc_abrir_videos">Abrir la sección de videos</string>
+    <string name="desc_abrir_revistas">Abrir la sección de revistas</string>
+    <string name="desc_portada_noticia">Portada de la noticia: %1$s</string>
+    <string name="desc_portada_video">Portada del video: %1$s</string>
+    <string name="desc_portada_revista">Portada de la revista: %1$s</string>
+    <string name="desc_reproducir_video">Reproducir el video: %1$s</string>
+    <string name="desc_enlace_noticia">Abrir enlace de la noticia</string>
+    <string name="desc_enlace_video">Abrir video en YouTube</string>
+    <string name="desc_enlace_revista">Abrir revista en PDF</string>
+    <string name="desc_cargando">Cargando contenido</string>
+</resources>

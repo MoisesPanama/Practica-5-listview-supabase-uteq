@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identidad visual UTEQ: verde institucional, dorado y acentos de apoyo. -->
+    <color name="verde_uteq">#00883A</color>
+    <color name="verde_tenue">#DCF0E2</color>
+    <color name="verde_pulsacion">#33006B2D</color>
+    <color name="oro_revista">#E0A825</color>
+
+    <!-- Acentos por tipo de contenido -->
+    <color name="azul_fecha">#5C6BC0</color>
+    <color name="morado_enlace">#5B3FBF</color>
+    <color name="rojo_video">#E53935</color>
+
+    <!-- Superficies y tipografía -->
+    <color name="lienzo">#F6F7F6</color>
+    <color name="superficie">#FFFFFFFF</color>
+    <color name="tinta">#2B2B2B</color>
+    <color name="tinta_suave">#5E6E64</color>
+    <color name="linea">#E3E6E4</color>
+    <color name="lienzo_imagen">#EEF2EF</color>
+    <color name="transparente">#00000000</color>
+</resources>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="199dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp">
+
+    <ImageView
+        android:id="@+id/fotoRevista"
+        android:layout_width="130dp"
+        android:layout_height="175dp"
+        android:background="@color/lienzo_imagen"
+        android:contentDescription="@string/desc_imagen_generica"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tituloRevista"
+        style="@style/TituloRevistaFila"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/fotoRevista"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Revista Mensual UTEQ" />
+
+    <ImageView
+        android:id="@+id/iconoFechaRevista"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_calendario"
+        app:layout_constraintBottom_toBottomOf="@id/fechaRevista"
+        app:layout_constraintStart_toEndOf="@id/fotoRevista"
+        app:layout_constraintTop_toTopOf="@id/fechaRevista"
+        android:layout_marginStart="14dp"
+        app:tint="@color/azul_fecha" />
+
+    <TextView
+        android:id="@+id/fechaRevista"
+        style="@style/FechaRevistaFila"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iconoFechaRevista"
+        app:layout_constraintTop_toBottomOf="@id/tituloRevista"
+        tools:text="Año: 2026 Mes 10" />
+
+    <ImageView
+        android:id="@+id/iconoVinculoRevista"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_pdf"
+        app:layout_constraintBottom_toBottomOf="@id/vinculoRevista"
+        app:layout_constraintStart_toEndOf="@id/fotoRevista"
+        app:layout_constraintTop_toTopOf="@id/vinculoRevista"
+        android:layout_marginStart="14dp"
+        app:tint="@color/oro_revista" />
+
+    <TextView
+        android:id="@+id/vinculoRevista"
+        style="@style/EnlaceFila"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="2dp"
+        android:contentDescription="@string/desc_enlace_revista"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iconoVinculoRevista"
+        app:layout_constraintTop_toBottomOf="@id/fechaRevista"
+        tools:text="https://www.uteq.edu.ec/revista-uteq/2026/Edicion-Octubre.pdf" />
+</androidx.constraintlayout.widget.ConstraintLayout>

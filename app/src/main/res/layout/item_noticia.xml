@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="14dp"
+    android:paddingBottom="14dp">
+
+    <TextView
+        android:id="@+id/etiquetaCategoria"
+        style="@style/CategoriaNoticia"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Investigación" />
+
+    <TextView
+        android:id="@+id/tituloNoticia"
+        style="@style/TituloNoticiaFila"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etiquetaCategoria"
+        tools:text="Titular de la noticia institucional" />
+
+    <ImageView
+        android:id="@+id/fotoNoticia"
+        android:layout_width="0dp"
+        android:layout_height="190dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/lienzo_imagen"
+        android:contentDescription="@string/desc_imagen_generica"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tituloNoticia" />
+
+    <ImageView
+        android:id="@+id/iconoFechaNoticia"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_calendario"
+        app:layout_constraintBottom_toBottomOf="@id/fechaNoticia"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/fechaNoticia"
+        app:tint="@color/azul_fecha" />
+
+    <TextView
+        android:id="@+id/fechaNoticia"
+        style="@style/FechaFila"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iconoFechaNoticia"
+        app:layout_constraintTop_toBottomOf="@id/fotoNoticia"
+        tools:text="Publicada el: 2026-08-06" />
+
+    <ImageView
+        android:id="@+id/iconoVinculoNoticia"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_web"
+        app:layout_constraintBottom_toBottomOf="@id/vinculoNoticia"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/vinculoNoticia"
+        app:tint="@color/morado_enlace" />
+
+    <TextView
+        android:id="@+id/vinculoNoticia"
+        style="@style/EnlaceFila"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="2dp"
+        android:contentDescription="@string/desc_enlace_noticia"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iconoVinculoNoticia"
+        app:layout_constraintTop_toBottomOf="@id/fechaNoticia"
+        tools:text="https://uteq.edu.ec/es/comunicacion/noticia/ejemplo" />
+</androidx.constraintlayout.widget.ConstraintLayout>

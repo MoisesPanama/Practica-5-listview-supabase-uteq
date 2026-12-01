@@ -1,0 +1,34 @@
+# Referencias de otra aplicación: nunca deben subirse
+/referencias/
+
+# Configuración local y credenciales
+local.properties
+
+# Archivos de IDE / IntelliJ
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Gradle
+.gradle/
+/build/
+/app/build/
+.externalNativeBuild/
+.cxx/
+/.kotlin/
+
+# Sistema operativo
+.DS_Store
+
+# Configuración del agente
+.opencode/
+AGENTS.md
+
+# Artefactos y registros que no deben versionarse
+*.apk
+*.aab
+*.log

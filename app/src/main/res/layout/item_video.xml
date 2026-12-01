@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="14dp"
+    android:paddingBottom="14dp">
+
+    <TextView
+        android:id="@+id/tituloVideo"
+        style="@style/TituloVideoFila"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Título del resumen semanal" />
+
+    <FrameLayout
+        android:id="@+id/marcoVideo"
+        android:layout_width="0dp"
+        android:layout_height="190dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/lienzo_imagen"
+        android:clickable="true"
+        android:contentDescription="@string/desc_reproducir_generico"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tituloVideo">
+
+        <ImageView
+            android:id="@+id/fotoVideo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/desc_imagen_generica"
+            android:scaleType="centerCrop" />
+
+        <ImageView
+            android:id="@+id/senalPlay"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:alpha="0.9"
+            android:clickable="false"
+            android:contentDescription="@null"
+            android:focusable="false"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_youtube_play" />
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/iconoFechaVideo"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_calendario"
+        app:layout_constraintBottom_toBottomOf="@id/fechaVideo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/fechaVideo"
+        app:tint="@color/azul_fecha" />
+
+    <TextView
+        android:id="@+id/fechaVideo"
+        style="@style/FechaFila"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iconoFechaVideo"
+        app:layout_constraintTop_toBottomOf="@id/marcoVideo"
+        tools:text="Publicada el: 2026-11-17" />
+
+    <ImageView
+        android:id="@+id/iconoVinculoVideo"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_video"
+        app:layout_constraintBottom_toBottomOf="@id/vinculoVideo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/vinculoVideo"
+        app:tint="@color/rojo_video" />
+
+    <TextView
+        android:id="@+id/vinculoVideo"
+        style="@style/EnlaceFila"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="2dp"
+        android:contentDescription="@string/desc_enlace_video"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iconoVinculoVideo"
+        app:layout_constraintTop_toBottomOf="@id/fechaVideo"
+        tools:text="https://www.youtube.com/shorts/ejemplo" />
+</androidx.constraintlayout.widget.ConstraintLayout>
